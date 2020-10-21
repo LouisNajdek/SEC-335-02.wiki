@@ -16,6 +16,8 @@ The first discovery I tried beyond the default was nmap -sS -T4 192.168.4.240/28
 
 -p - Used to scan a specific port or port range. An example would be "nmap -p 80 192.168.4.251". 
 
+-sP - skip port scan
+
 -sV - Used to detect services. An example from the lab was scanning specific ports, a possible command being "nmap -sV -p 80 192.168.4.251", which would scan the services on port 80. 
 
 -O - Used to detect the operation system used. Is not always accurate. 
